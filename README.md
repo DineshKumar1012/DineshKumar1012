@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @DineshKumar1012
 - 👀 I’m interested in app developement
-- 🌱 I’m currently learning full stack devoplement courses like html,css,javascript,Java,Angular
+- 🌱 I’m currently learning full stack devoplement and GEN AI
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me (dineshmahanthi7@gmail.com)
 
